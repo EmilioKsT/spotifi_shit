@@ -1,0 +1,12 @@
+{
+  "0xE0E016E9": "play_pause",
+  "0xE0E048B7": "next_track",
+  "0xE0E008F7": "prev_track",
+  "0xE0E0E01F": "volume_up",
+  "0xE0E0D02F": "volume_down",
+  "0xE0E046B9": "seek_forward",
+  "0xE0E0A659": "seek_backward",
+  "0xFF42BD": "toggle_shuffle",
+  "0xFF5AA5": "cycle_repeat",
+  "0xFFA25D": "save_current_track"
+}

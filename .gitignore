@@ -1,0 +1,14 @@
+# Credenciales y token: nunca al repo
+.env
+.spotify-token.json
+.consola.lock
+.cache
+.cache-*
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.egg-info/
+.pytest_cache/
