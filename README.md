@@ -1,4 +1,4 @@
-# spotifi_shit
+# Consola Spotify ESP32
 
 ![Python](https://img.shields.io/badge/python-3.13%2B-3776AB?logo=python&logoColor=white)
 ![ESP32](https://img.shields.io/badge/ESP32-Arduino-E7352C?logo=espressif&logoColor=white)
@@ -17,7 +17,7 @@ mando IR ──▶ ESP32 ──USB──▶ consola (Python, en tu PC) ──▶
 ## Uso rápido
 
 ```bash
-git clone https://github.com/EmilioKsT/spotifi_shit.git && cd spotifi_shit
+git clone https://github.com/EmilioKsT/consola-spotify-esp32.git && cd consola-spotify-esp32
 python3 -m venv .venv && .venv/bin/pip install -r requirements.txt
 cp .env.example .env               # pon tu SPOTIFY_CLIENT_ID y SPOTIFY_CLIENT_SECRET
 .venv/bin/python -m consola.login  # solo la primera vez: autoriza en el navegador
